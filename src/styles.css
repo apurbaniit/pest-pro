@@ -1,0 +1,31 @@
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.6 system-ui,sans-serif;color:#17241c;background:#fff}
+header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:12px 5%;background:#0f3d2a}
+header a{color:#fff;text-decoration:none;margin-right:16px}
+.logo{font-size:1.4rem;font-weight:800}
+.header-brand-image{display:flex;align-items:center;justify-content:center;width:70px;height:70px;margin-left:auto;padding:3px;overflow:hidden;border-radius:12px;background:#fff}
+.header-brand-image img{display:block;width:100%;height:100%;object-fit:contain}
+main{max-width:900px;margin:auto;padding:24px 5%;min-height:70vh}
+.hero{background:#ffd447;padding:40px 24px;border-radius:8px}
+h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.1;margin:0 0 12px}
+.services{list-style:none;padding:0}
+.services li{border-top:2px solid #0f3d2a;padding:8px 0}
+.btn{display:inline-block;background:#0f3d2a;color:#fff;border:0;border-radius:6px;padding:12px 20px;font:inherit;text-decoration:none;cursor:pointer}
+form{display:grid;gap:14px;max-width:460px}
+input,select,textarea{display:block;width:100%;padding:10px;font:inherit;border:1px solid #778;border-radius:6px}
+footer{padding:20px 5%;background:#0f3d2a;color:#fff}
+.home-carousel{margin:-4px 0 34px;border-radius:16px;overflow:hidden;background:#142b20}
+.carousel-item{height:clamp(420px,58vw,620px);position:relative}
+.carousel-photo{position:absolute;inset:0;background-size:cover;background-position:center}
+.carousel-item::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,28,19,.84),rgba(8,28,19,.22) 78%)}
+.carousel-caption{z-index:1;right:12%;left:12%;bottom:16%;text-align:left;max-width:680px}
+.carousel-caption .eyebrow{display:inline-block;margin-bottom:12px;color:#ffe27a;font-size:.88rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.carousel-caption h1{max-width:640px;color:#fff;font-size:clamp(2.4rem,6vw,4.7rem);font-weight:800;text-shadow:0 2px 18px #0005}
+.carousel-caption p{max-width:570px;margin:18px 0 24px;color:#f5f8f6;font-size:clamp(1rem,2vw,1.25rem);line-height:1.55}
+.carousel-caption .btn{font-weight:700;color:#17241c}
+.carousel-indicators{z-index:2}
+.service-intro{text-align:center;margin:0 auto 20px}
+.service-intro h2{color:#0f3d2a;font-weight:800}
+.service-intro p{margin:0;color:#526158}
+@media(max-width:600px){.carousel-item{height:500px}.carousel-caption{right:12%;left:12%;bottom:14%}.carousel-caption p{font-size:1rem}.carousel-control-prev,.carousel-control-next{width:9%}}
+@media(max-width:600px){header{gap:8px}.logo{margin-right:auto}.site-header nav{order:3;width:100%;display:flex;justify-content:space-between}.site-header nav a{margin:0;font-size:.9rem}.header-brand-image{width:56px;height:56px}}
